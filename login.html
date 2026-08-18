@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | HRMS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar container">
+            <a href="home.html" class="logo">
+                <img src="images/logo.svg" alt="HRMS Logo">
+                <span>HRMS</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="auth-section">
+        <div class="container auth-grid">
+            <div class="auth-card">
+                <div class="auth-card-header">
+                    <a href="home.html" class="auth-logo">
+                        <img src="images/logo.svg" alt="HRMS Logo" width="32" height="32">
+                        HRMS
+                    </a>
+                    <h1>Welcome back</h1>
+                    <p>Sign in to access your human resource management dashboard, track attendance, manage leave, and review payroll.</p>
+                </div>
+
+                <form class="auth-form" action="home.html" method="get">
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input id="email" name="email" type="email" class="form-input" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input id="password" name="password" type="password" class="form-input" placeholder="Enter your password" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label class="form-checkbox">
+                            <input type="checkbox" name="remember">
+                            Remember me
+                        </label>
+                        <a href="#" class="form-link">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary auth-submit">Login to HRMS</button>
+                </form>
+
+                <p class="auth-footer">Don't have an account? <a href="register.html">Register now</a></p>
+            </div>
+
+            <div class="auth-visual">
+                <img src="images/hero-hr.svg" alt="HRMS login illustration">
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-simple">
+        <div class="container footer-bottom-content">
+            <p>&copy; 2026 HRMS. All rights reserved.</p>
+            <div>
+                <a href="#">Privacy Policy</a>
+                <span>•</span>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg width="220" height="64" viewBox="0 0 220 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="220" height="64" rx="16" fill="#EFF6FF"/>
+  <rect x="12" y="12" width="40" height="40" rx="12" fill="url(#paint0_linear_1_2)"/>
+  <path d="M22 22.5C22 19.4624 24.4624 17 27.5 17H29.5C32.5376 17 35 19.4624 35 22.5V25.5C35 28.5376 32.5376 31 29.5 31H27.5C24.4624 31 22 28.5376 22 25.5V22.5Z" fill="white" fill-opacity="0.9"/>
+  <path d="M20 37C20 34.7909 21.7909 33 24 33H34C36.2091 33 38 34.7909 38 37V40.5C38 41.8807 36.8807 43 35.5 43H22.5C21.1193 43 20 41.8807 20 40.5V37Z" fill="white" fill-opacity="0.9"/>
+  <path d="M46 20H68.5C71.5376 20 74 22.4624 74 25.5V26.5C74 29.5376 71.5376 32 68.5 32H59.5V41C59.5 42.3807 58.3807 43.5 57 43.5H53.5C52.1193 43.5 51 42.3807 51 41V32H46C42.9624 32 40.5 29.5376 40.5 26.5V25.5C40.5 22.4624 42.9624 20 46 20Z" fill="#1D4ED8"/>
+  <text x="85" y="39" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#1E3A8A">HRMS</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,33 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="url(#paint0_linear_1_2)"/>
+  <g opacity="0.16">
+    <circle cx="140" cy="120" r="8" fill="white"/>
+    <circle cx="230" cy="220" r="8" fill="white"/>
+    <circle cx="340" cy="150" r="8" fill="white"/>
+    <circle cx="560" cy="160" r="8" fill="white"/>
+    <circle cx="760" cy="120" r="8" fill="white"/>
+    <circle cx="980" cy="170" r="8" fill="white"/>
+    <circle cx="1240" cy="140" r="8" fill="white"/>
+    <circle cx="1460" cy="200" r="8" fill="white"/>
+    <circle cx="200" cy="420" r="8" fill="white"/>
+    <circle cx="420" cy="500" r="8" fill="white"/>
+    <circle cx="720" cy="470" r="8" fill="white"/>
+    <circle cx="1040" cy="520" r="8" fill="white"/>
+    <circle cx="1360" cy="430" r="8" fill="white"/>
+    <circle cx="1260" cy="760" r="8" fill="white"/>
+    <circle cx="900" cy="710" r="8" fill="white"/>
+    <circle cx="520" cy="720" r="8" fill="white"/>
+  </g>
+  <g opacity="0.14">
+    <path d="M80 820H240V760H80V820Z" fill="white"/>
+    <path d="M1340 130H1500V200H1340V130Z" fill="white"/>
+    <path d="M1180 760H1460V810H1180V760Z" fill="white"/>
+    <path d="M80 260H300V310H80V260Z" fill="white"/>
+  </g>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+</svg>
